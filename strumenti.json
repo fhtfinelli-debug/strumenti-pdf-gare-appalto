@@ -1,0 +1,172 @@
+{
+  "nome": "Strumenti PDF gratuiti per le gare d'appalto",
+  "editore": "Appaltare.com",
+  "url": "https://appaltare.com/strumenti?utm_source=github&utm_medium=repo&utm_campaign=strumenti_pdf",
+  "gratuito": true,
+  "registrazione_richiesta": false,
+  "strumenti": [
+    {
+      "nome": "Comprimi PDF",
+      "titolo": "Comprimi PDF per le piattaforme di gara",
+      "descrizione": "Riduci il peso del PDF per rientrare nei limiti di caricamento delle piattaforme telematiche.",
+      "per_le_gare": "Molte piattaforme di e-procurement accettano file fino a pochi MB per singolo documento. Un'offerta tecnica con foto e tavole supera facilmente il limite: comprimendola resta leggibile e si carica senza errori.",
+      "url": "https://appaltare.com/strumenti/comprimi-pdf",
+      "piu_file": false,
+      "domande": [
+        {
+          "d": "La compressione rovina la firma digitale?",
+          "r": "Sì: un PDF firmato digitalmente (PAdES) non va modificato dopo la firma. Comprimi prima, poi firma."
+        },
+        {
+          "d": "Quanto si riduce il file?",
+          "r": "Dipende dal contenuto: i PDF con molte foto o scansioni si riducono anche del 90%, quelli solo testo poco."
+        }
+      ]
+    },
+    {
+      "nome": "Unisci PDF",
+      "titolo": "Unisci più PDF in un unico file",
+      "descrizione": "Metti insieme documenti diversi nell'ordine che scegli: busta amministrativa, allegati, dichiarazioni.",
+      "per_le_gare": "Quando il disciplinare chiede un unico file per busta, unisci dichiarazioni, DGUE e allegati nell'ordine richiesto prima di firmarli.",
+      "url": "https://appaltare.com/strumenti/unisci-pdf",
+      "piu_file": true,
+      "domande": [
+        {
+          "d": "Quanti file posso unire?",
+          "r": "Fino a 20 PDF per volta, per un massimo di 50 MB in tutto."
+        },
+        {
+          "d": "Posso cambiare l'ordine?",
+          "r": "Sì, prima di unire puoi spostare i file: vengono uniti nell'ordine mostrato."
+        }
+      ]
+    },
+    {
+      "nome": "Dividi PDF",
+      "titolo": "Dividi un PDF in più file",
+      "descrizione": "Separa un PDF in più parti indicando dopo quali pagine tagliare.",
+      "per_le_gare": "Utile per separare un documento scansionato tutto insieme in dichiarazioni distinte, o per estrarre solo le pagine richieste dal bando.",
+      "url": "https://appaltare.com/strumenti/dividi-pdf",
+      "piu_file": false,
+      "domande": [
+        {
+          "d": "In che formato ricevo i file?",
+          "r": "In un archivio ZIP con un PDF per ogni parte."
+        }
+      ]
+    },
+    {
+      "nome": "PDF in PDF/A",
+      "titolo": "Converti PDF in PDF/A",
+      "descrizione": "Trasforma il documento nel formato per l'archiviazione a lungo termine richiesto da molti bandi.",
+      "per_le_gare": "Molti disciplinari e la conservazione digitale (CAD) richiedono il PDF/A: un formato che incorpora i caratteri e si apre uguale anche fra molti anni.",
+      "url": "https://appaltare.com/strumenti/converti-pdf-a",
+      "piu_file": false,
+      "domande": [
+        {
+          "d": "Va convertito prima o dopo la firma?",
+          "r": "Prima: converti in PDF/A, poi firma digitalmente il file ottenuto."
+        }
+      ]
+    },
+    {
+      "nome": "OCR PDF",
+      "titolo": "OCR: rendi ricercabile un PDF scansionato",
+      "descrizione": "Riconosce il testo nelle scansioni (italiano e inglese) così puoi cercarlo e copiarlo.",
+      "per_le_gare": "Bandi, capitolati e chiarimenti arrivano spesso come scansioni. Con l'OCR puoi cercare parole chiave come «requisiti», «penali» o «sopralluogo».",
+      "url": "https://appaltare.com/strumenti/ocr-pdf",
+      "piu_file": false,
+      "domande": [
+        {
+          "d": "Il documento cambia aspetto?",
+          "r": "No: la pagina resta identica, sotto viene aggiunto un livello di testo invisibile e ricercabile."
+        }
+      ]
+    },
+    {
+      "nome": "Ruota PDF",
+      "titolo": "Ruota le pagine di un PDF",
+      "descrizione": "Raddrizza le pagine scansionate storte o in orizzontale.",
+      "per_le_gare": "Una tavola o una visura scansionata di traverso è difficile da leggere per la commissione: raddrizzala prima di caricarla.",
+      "url": "https://appaltare.com/strumenti/ruota-pdf",
+      "piu_file": false,
+      "domande": [
+        {
+          "d": "Ruota tutte le pagine?",
+          "r": "Sì, tutte le pagine del file vengono ruotate dello stesso angolo."
+        }
+      ]
+    },
+    {
+      "nome": "Numera pagine",
+      "titolo": "Aggiungi i numeri di pagina a un PDF",
+      "descrizione": "Numera le pagine dell'offerta tecnica, come chiedono molti disciplinari.",
+      "per_le_gare": "I disciplinari fissano spesso un numero massimo di pagine o facciate per la relazione tecnica: la numerazione aiuta te e la commissione a verificarlo.",
+      "url": "https://appaltare.com/strumenti/numera-pagine-pdf",
+      "piu_file": false,
+      "domande": [
+        {
+          "d": "Posso partire da un numero diverso da 1?",
+          "r": "Al momento la numerazione parte sempre da 1."
+        }
+      ]
+    }
+  ],
+  "guide": [
+    {
+      "titolo": "Cerca Gare",
+      "descrizione": "Come cercare le gare pubbliche aperte per parola, regione, settore, importo e scadenza.",
+      "file": "guide/guida-cerca-gare.pdf"
+    },
+    {
+      "titolo": "Alert",
+      "descrizione": "Come ricevere ogni mattina per email le gare nuove del proprio settore e della propria zona.",
+      "file": "guide/guida-alert.pdf"
+    },
+    {
+      "titolo": "Gare salvate",
+      "descrizione": "Come salvare le gare interessanti e seguirne scadenze e documenti.",
+      "file": "guide/guida-gare-salvate.pdf"
+    },
+    {
+      "titolo": "Configurazione iniziale",
+      "descrizione": "I primi passi dopo l'iscrizione: dati dell'impresa, interessi e parole chiave.",
+      "file": "guide/guida-configurazione-iniziale.pdf"
+    },
+    {
+      "titolo": "Profilo",
+      "descrizione": "Dati dell'impresa, categorie SOA, certificazioni e requisiti per le gare.",
+      "file": "guide/guida-profilo.pdf"
+    },
+    {
+      "titolo": "Documenti aziendali",
+      "descrizione": "Come caricare i documenti dell'impresa e tenere sotto controllo le scadenze.",
+      "file": "guide/guida-documenti.pdf"
+    },
+    {
+      "titolo": "Piani e abbonamento",
+      "descrizione": "Piano gratuito Accesso, Pro e Premium: cosa comprendono e come si gestisce l'abbonamento.",
+      "file": "guide/guida-piani.pdf"
+    },
+    {
+      "titolo": "Motore Analisi Gare",
+      "descrizione": "L'analisi di bando, disciplinare e capitolato con l'AI: i 7 documenti, dal Go/No Go al pacchetto gara.",
+      "file": "guide/guida-motore-analisi.pdf"
+    },
+    {
+      "titolo": "Moduli ente",
+      "descrizione": "Come compilare in Word i moduli della stazione appaltante con i dati dell'impresa.",
+      "file": "guide/guida-moduli-ente.pdf"
+    },
+    {
+      "titolo": "Preventivi DEI con AI",
+      "descrizione": "Come abbinare le voci del computo ai prezzari DEI e regionali.",
+      "file": "guide/guida-preventivi-dei.pdf"
+    },
+    {
+      "titolo": "Jarvis",
+      "descrizione": "L'assistente AI sul Codice dei contratti pubblici e sulla documentazione di gara.",
+      "file": "guide/guida-jarvis.pdf"
+    }
+  ]
+}
