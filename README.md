@@ -1,3 +1,5 @@
+> **Questo repository si è spostato in [github.com/appaltare/strumenti-pdf-gare-appalto](https://github.com/appaltare/strumenti-pdf-gare-appalto)**, insieme agli altri progetti pubblici di Appaltare. Qui non verrà più aggiornato.
+
 # Strumenti PDF gratuiti per le gare d'appalto
 
 **7 strumenti online gratuiti per preparare i documenti delle gare pubbliche**: comprimere i PDF per le piattaforme telematiche,
